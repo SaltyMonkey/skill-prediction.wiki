@@ -1,5 +1,7 @@
 # Race Specific Durations and Distances on Skills Status
 
+Note: For contributions on distance and duration data from particular race that isn't done yet DM Leiki#8317 on discord.
+
 ###  Warrior
   
 * Done: Popori
