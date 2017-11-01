@@ -2,33 +2,38 @@
   
 Done: Popori
 
-Done but pending to add: Male High Elf
+Done but pending to add: Male High Elf.
 
 # Lancer
 
-Done but Pending to add: Popori, Male Human, Male Aman
+Done but Pending to add: Popori, Male Human, Male Aman.
 
 # Slayer
 
-Done but pending to add:  Male castanic, Baraka.
+Done but pending to add:  Male castanic, Baraka, Male Aman, Female Aman, Male Slayer.
 
+# Berserker
 
-    M.Human: Lancer, Slayer, Archer
+Done but pending to add: Popori, Baraka, Male Castanic(Almost done).
 
-    F.Human: None
+# Sorcerer
 
-    M.Elf: Warrior, Lancer, Slayer
+Done: All skills on all races up to lvl 18, so core pve dps stuff(Also Meteor Shower).
 
-    F.Elf: Mystic
+Fully Done but pending to add: Male Aman, Female Aman.
 
-    M.Aman: Lancer, Slayer, Sorcerer
+# Archer
 
-    F.Aman: Lancer, Slayer, Sorcerer
+Done but pending to add:  Male Human, Popori.
 
-    M.Cast: Slayer
+# Priest
 
-    F.Cast: None
+Done: Male Casta.
 
-    Popori: Warrior, Lancer, Slayer, Berserker, Archer, 
+# Mystic
 
-    Baraka: Slayer, Berzerker
+Done but pending to add: Male and Female High Elf.
+
+# Gunner
+
+Supposly equalized. Pending on confirmation.
