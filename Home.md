@@ -54,10 +54,10 @@ For advanced users: Don't bully my IDE
 Note: If when you open the file from config/skills.js it looks all spoopy and messy this is usually due to using Notepad!
 
 
-As you can notice this is unnaceptable so instead we utilized anything else of the options we have:
+As you can notice this is unnaceptable so instead we recommend utilizing anything else:
 ![](https://i.imgur.com/lMletcp.jpg)
 * [Visual Studio Code](https://code.visualstudio.com/)
-*[Notepad++](https://notepad-plus-plus.org/)
+* [Notepad++](https://notepad-plus-plus.org/)
 * Wordpad(May be found in your computer)
 * Anything else is on your favorite search engine
 
