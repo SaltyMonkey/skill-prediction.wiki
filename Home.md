@@ -47,7 +47,7 @@ Note: For contributions on distance and duration data from particular race that 
 
 # Commenting in JavaScript(aka if you want a skill to not be afected by SP)
 
-To comment something in JS we simply enclose the content with `/*` at the start and `*/` at the end, for classes you can add it to the whole thing instead of going skill per skill, also, // will do a one line comment, if you ever find that useful.
+To comment something in JS we simply enclose the content with `/*` at the start and `*/` at the end, for classes you can add it to the whole thing instead of going skill per skill, also, `//` will do a one line comment, if you ever find that useful.
 
 For advanced users: Don't bully my IDE
 
