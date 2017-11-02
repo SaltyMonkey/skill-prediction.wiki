@@ -41,3 +41,5 @@ Note: For contributions on distance and duration data from particular race that 
 ### Gunner
 
 * Supposly equalized. Pending on confirmation.
+
+![](https://image.prntscr.com/image/eekG0oDNRaCFQbefxDNdHA.png)
