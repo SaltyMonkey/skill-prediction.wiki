@@ -43,3 +43,24 @@ Note: For contributions on distance and duration data from particular race that 
 * Supposly equalized. Pending on confirmation.
 
 ![](https://image.prntscr.com/image/eekG0oDNRaCFQbefxDNdHA.png)
+:^)
+
+# Commenting in JavaScript(aka if you want a skill to not be afected by SP)
+
+To comment something in JS we simply enclose the content with `/*` at the start and `*/` at the end, for classes you can add it to the whole thing instead of going skill per skill, also, // will do a one line comment, if you ever find that useful.
+
+For advanced users: Don't bully my IDE
+
+Note: If when you open the file from config/skills.js it looks all spoopy and messy this is usually due to using Notepad!
+
+For advanced users: Don't bully my Win 7 ;w;
+## Ad space
+
+Get [Fps Utils](https://github.com/hugedong69/fps-utils) from HugeDong69 Now! and Now for only 0.6969 cents it can be yours instantly! Wow, that's so cheap, Damn!
+
+### Now onto some comments of our great buyers:
+
+From Brandy: 
+> Since i've been using Fps Utils i've finally achieved the true form to play tera, i can finally do mobs or CU without having to see my fps go from 80 down to 20-10 in mere seconds, it has been so great! Oh, and it also comes with mount combat, 100% recommended!
+
+Wip wip wip
