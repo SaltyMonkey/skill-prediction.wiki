@@ -53,7 +53,18 @@ For advanced users: Don't bully my IDE
 
 Note: If when you open the file from config/skills.js it looks all spoopy and messy this is usually due to using Notepad!
 
+
+As you can notice this is unnaceptable so instead we utilized anything else of the options we have:
+![](https://imgur.com/lMletcp)
+[Visual Studio Code](https://code.visualstudio.com/)
+[Notepad++](https://notepad-plus-plus.org/)
+Wordpad(May be found in your computer)
+Anything else is on your favorite search engine
+
+Note of the note: Wordpad may still be awful so Notepad++ is suggested as a quick tool to get the job done.
+
 For advanced users: Don't bully my Win 7 ;w;
+
 ## Ad space
 
 Get [Fps Utils](https://github.com/hugedong69/fps-utils) from HugeDong69 Now! and Now for only 0.6969 cents it can be yours instantly! Wow, that's so cheap, Damn!
@@ -61,6 +72,6 @@ Get [Fps Utils](https://github.com/hugedong69/fps-utils) from HugeDong69 Now! an
 ### Now onto some comments of our great buyers:
 
 From Brandy: 
-> Since i've been using Fps Utils i've finally achieved the true form to play tera, i can finally do mobs or CU without having to see my fps go from 80 down to 20-10 in mere seconds, it has been so great! Oh, and it also comes with mount combat, 100% recommended!
+> Since i've been using Fps Utils i've finally achieved the true form to play tera, i can finally do mobs or CU without having to see my fps go from 80 down to 20-10 in mere seconds, it has been so great! Oh, and it also comes with mount combat, 100% recommended! HOHOHOHO!
 
 Wip wip wip
