@@ -55,11 +55,11 @@ Note: If when you open the file from config/skills.js it looks all spoopy and me
 
 
 As you can notice this is unnaceptable so instead we utilized anything else of the options we have:
-![](https://imgur.com/lMletcp)
-[Visual Studio Code](https://code.visualstudio.com/)
-[Notepad++](https://notepad-plus-plus.org/)
-Wordpad(May be found in your computer)
-Anything else is on your favorite search engine
+![](https://i.imgur.com/lMletcp.jpg)
+* [Visual Studio Code](https://code.visualstudio.com/)
+*[Notepad++](https://notepad-plus-plus.org/)
+* Wordpad(May be found in your computer)
+* Anything else is on your favorite search engine
 
 Note of the note: Wordpad may still be awful so Notepad++ is suggested as a quick tool to get the job done.
 
