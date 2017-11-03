@@ -38,6 +38,7 @@ Note: For contributions on distance and duration data from particular race that 
 
 ### Mystic
 
+* Done: Elin.
 * Done but pending to add: Male and Female High Elf.
 
 ### Gunner
