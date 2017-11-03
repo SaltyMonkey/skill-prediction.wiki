@@ -56,6 +56,7 @@ For advanced users: Don't bully my IDE
 
 Note: If when you open the file from config/skills.js it looks all spoopy and messy this is usually due to using Notepad!
 
+![](https://i.imgur.com/nTRHpEf.png)
 
 As you can notice this is unnaceptable so instead we recommend utilizing anything else:
 ![](https://i.imgur.com/lMletcp.jpg)
@@ -64,7 +65,7 @@ As you can notice this is unnaceptable so instead we recommend utilizing anythin
 * Wordpad(May be found in your computer)
 * Anything else is on your favorite search engine
 
-Note of the note: Wordpad may still be awful so Notepad++ is suggested as a quick tool to get the job done.
+Note of the note: Wordpad may still be awful so [Notepad++](https://notepad-plus-plus.org/) is suggested as a quick tool to get the job done. It's also very lightweight!
 
 For advanced users: Don't bully my Win 7 ;w;
 
