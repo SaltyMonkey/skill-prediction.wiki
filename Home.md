@@ -60,6 +60,7 @@ Note: If when you open the file from config/skills.js it looks all spoopy and me
 ![](https://i.imgur.com/18KldW0.png)
 
 As you can notice this is unnaceptable in comparisson so instead we recommend utilizing anything else:
+
 ![](https://i.imgur.com/lMletcp.jpg)
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [Notepad++](https://notepad-plus-plus.org/)
@@ -68,7 +69,7 @@ As you can notice this is unnaceptable in comparisson so instead we recommend ut
 
 Note of the note: Wordpad may still be awful so [Notepad++](https://notepad-plus-plus.org/) is suggested as a quick tool to get the job done. It's also very lightweight!
 
-For advanced users: Don't bully my Win 7 ;w;
+For advanced users: Don't bully my Win 7
 
 ## Ad space
 
