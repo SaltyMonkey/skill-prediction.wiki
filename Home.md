@@ -1,5 +1,6 @@
 # Race Specific Durations and Distances on Skills Status
 
+
 Note: For contributions on distance and duration data from particular race that isn't done yet DM Leiki#8317 on discord or PR them if you know how to add them already.
 
 ###  Warrior
@@ -45,18 +46,22 @@ Note: For contributions on distance and duration data from particular race that 
 
 * Supposly equalized. Pending on confirmation. Pending on Elin gunner release ~
 
+
 ![](https://image.prntscr.com/image/eekG0oDNRaCFQbefxDNdHA.png)
-:^)
+
 
 # Commenting in JavaScript(aka if you want a skill to not be afected by SP)
 
+
 To comment something in JS we simply enclose the content with **`/*`** at the start and **`*/`** at the end, for classes you can add it to the whole thing instead of going skill per skill, also, **`//`** will do a one line comment, if you ever find that useful.
+
 
 *Now on to how to actually comment skills in SP*
 
  We first start with navigating to **`*\tera-proxy\bin\node_modules\skill-prediction\config`** And open the **`skills.js`** file with a text editor that enables us to, preferably Notepad++, VSC or anything else that is as well, fancy.
 
 For advanced users: Don't bully my IDE
+
 
 Note: If when you open the file from config/skills.js it looks all spoopy and messy this is usually due to using Notepad!
 
@@ -74,6 +79,7 @@ As you can notice this is unnaceptable in comparisson so instead we recommend ut
 Note of the note: Wordpad may still be awful so [Notepad++](https://notepad-plus-plus.org/) is suggested as a quick tool to get the job done. It's also very lightweight!
 
 For advanced users: Don't bully my Win 7
+
 
 ## Ad space
 
