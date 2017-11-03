@@ -4,35 +4,37 @@ Note: For contributions on distance and duration data from particular race that 
 
 ###  Warrior
   
-* Done: Popori
-
-* Done but pending to add: Male High Elf.
+* Done: Male High Elf, Popori, Elin.
 
 ### Lancer
 
+* Done: Elin.
 * Done but Pending to add: Popori, Male Human, Male Aman.
 
 ### Slayer
 
+* Done: Elin.
 * Done but pending to add:  Male castanic, Baraka, Male Aman, Female Aman, Male Slayer.
 
 ### Berserker
 
+* Done: Elin.
 * Done but pending to add: Popori, Baraka, Male Castanic(Almost done).
 
 ### Sorcerer
 
-* Done: All skills on all races up to lvl 18, so core pve dps stuff(Also Meteor Shower).
+* Done: All skills on all races up to lvl 18, so core pve dps stuff(Also Meteor Shower). Elin.
 
 * Fully Done but pending to add: Male Aman, Female Aman.
 
 ### Archer
 
+* Done: Elin.
 * Done but pending to add:  Male Human, Popori.
 
 ### Priest
 
-* Done: Male Casta.
+* Done: Male Casta, Elin
 
 ### Mystic
 
@@ -40,7 +42,7 @@ Note: For contributions on distance and duration data from particular race that 
 
 ### Gunner
 
-* Supposly equalized. Pending on confirmation.
+* Supposly equalized. Pending on confirmation. Pending on Elin gunner release ~
 
 ![](https://image.prntscr.com/image/eekG0oDNRaCFQbefxDNdHA.png)
 :^)
