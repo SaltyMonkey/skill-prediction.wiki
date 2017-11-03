@@ -52,7 +52,9 @@ Note: For contributions on distance and duration data from particular race that 
 
 To comment something in JS we simply enclose the content with **`/*`** at the start and **`*/`** at the end, for classes you can add it to the whole thing instead of going skill per skill, also, **`//`** will do a one line comment, if you ever find that useful.
 
-*Now on to how to actually comment skills in SP*, we first start with navigating to **`*\tera-proxy\bin\node_modules\skill-prediction\config`** And open the **`skills.js`** file with a text editor that enables us to, preferably Notepad++, VSC or anything else that is as well, fancy.
+*Now on to how to actually comment skills in SP*
+
+ We first start with navigating to **`*\tera-proxy\bin\node_modules\skill-prediction\config`** And open the **`skills.js`** file with a text editor that enables us to, preferably Notepad++, VSC or anything else that is as well, fancy.
 
 For advanced users: Don't bully my IDE
 
