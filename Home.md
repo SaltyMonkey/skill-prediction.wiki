@@ -65,7 +65,7 @@ As you can notice this is unnaceptable in comparisson so instead we recommend ut
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [Notepad++](https://notepad-plus-plus.org/)
 * Wordpad(May be found in your computer)
-* Anything else is on your favorite search engine
+* Anything else is on your favorite online searching engine
 
 Note of the note: Wordpad may still be awful so [Notepad++](https://notepad-plus-plus.org/) is suggested as a quick tool to get the job done. It's also very lightweight!
 
