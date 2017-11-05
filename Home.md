@@ -48,8 +48,7 @@ Note: For contributions on distance and duration data from particular race that 
 
 
 ![](https://image.prntscr.com/image/eekG0oDNRaCFQbefxDNdHA.png)
-
-
+***
 # Commenting in JavaScript(aka if you want a skill to not be afected by SP)
 
 
@@ -65,6 +64,7 @@ For advanced users: Don't bully my IDE
 
 Note: If when you open the file from config/skills.js it looks all spoopy and messy this is usually due to using Notepad!
 
+
 ![](https://i.imgur.com/nTRHpEf.png)
 ![](https://i.imgur.com/18KldW0.png)
 
@@ -79,8 +79,7 @@ As you can notice this is unnaceptable in comparisson so instead we recommend ut
 Note of the note: Wordpad may still be awful so [Notepad++](https://notepad-plus-plus.org/) is suggested as a quick tool to get the job done. It's also very lightweight!
 
 For advanced users: Don't bully my Win 7
-
-
+***
 ## Ad space
 
 Get [Fps Utils](https://github.com/hugedong69/fps-utils) from HugeDong69 Now! Completely guaranteed to boost your fps by an abysmal margin!, and Now for only 0.6969 cents it can be yours instantly! Wow, that's so cheap, Damn!
