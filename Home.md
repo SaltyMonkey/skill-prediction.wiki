@@ -83,7 +83,7 @@ For advanced users: Don't bully my Win 7
 
 ## Ad space
 
-Get [Fps Utils](https://github.com/hugedong69/fps-utils) from HugeDong69 Now! and Now for only 0.6969 cents it can be yours instantly! Wow, that's so cheap, Damn!
+Get [Fps Utils](https://github.com/hugedong69/fps-utils) from HugeDong69 Now! Completely guaranteed to boost your fps by an abysmal margin!, and Now for only 0.6969 cents it can be yours instantly! Wow, that's so cheap, Damn!
 
 ### Now onto some comments of our great buyers:
 
