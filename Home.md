@@ -59,6 +59,14 @@ To comment something in JS we simply enclose the content with **`/*`** at the st
 
  We first start with navigating to **`*\tera-proxy\bin\node_modules\skill-prediction\config`** And open the **`skills.js`** file with a text editor that enables us to, preferably Notepad++, VSC or anything else that is as well, fancy.
 
+Now, then again, hit Ctrl + F and search for whatever skill or class we want to comment. We should stumble across something like this:
+
+![](https://i.imgur.com/Wc7nRrD.png)
+
+We found the skill and we know where to look so we just add **`/*`** at the start and **`*/`** respectively at the end and save the file! Should end looking something like this:
+
+![](https://i.imgur.com/SozhHO1.png)
+
 For advanced users: Don't bully my IDE
 
 
@@ -76,7 +84,7 @@ As you can notice this is unnaceptable in comparisson so instead we recommend ut
 * Wordpad(May be found in your computer)
 * Anything else is on your favorite online searching engine
 
-Note of the note: Wordpad may still be awful so [Notepad++](https://notepad-plus-plus.org/) is suggested as a quick tool to get the job done. It's also very lightweight!
+Note of the note: Wordpad may still be awful so [Notepad++](https://notepad-plus-plus.org/) is suggested as a quick tool to get the job done. It's also very lightweight! I used VSC for the guide.
 
 For advanced users: Don't bully my Win 7
 ***
