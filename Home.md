@@ -100,7 +100,7 @@ From Brandy:
 > *"Since i've been using Fps Utils i've finally achieved the true form of playing tera, i can finally do mobs or CU without having to see my fps go from 80 down to 20-10 in mere seconds, it has been so great! Oh, and it also comes with mount combat, 100% recommended! HOHOHOHO!"*
 
 From Beng:
-> *"I must admit Fps Utils it's an amazing tool and has completely empowered my tera experience, even if Hugedong69 is a degenerate and he deserves to be in jail, his work although, doesn't, it's a piece of art. Yeah i think fps utilis is alright."*
+> *"I must admit Fps Utils it's an amazing tool and has completely empowered my tera experience, even if Hugedong69 is a degenerate and deserves to be in jail, his work although, doesn't, it's a piece of art. Yeah i think fps utilis is alright."*
 ***
 ## Races observations
 Wip wip
