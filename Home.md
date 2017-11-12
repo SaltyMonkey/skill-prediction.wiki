@@ -3,21 +3,18 @@
 # Race Specific Durations and Distances on Skills Status
 
 
-Note: For contributions on distance and duration data from particular race that isn't done yet DM Leiki#8317 on discord or PR them if you know how to add them already.
-
 ###  Warrior
   
 * Done: Male High Elf, Popori, Elin.
 
 ### Lancer
 
-* Done: Elin.
-* Done but Pending to add: Popori, Male Human, Male Aman.
+* Done: Popori, Male Human, Male Aman, Elin.
 
 ### Slayer
 
-* Done: Elin.
-* Done but pending to add:  Male castanic, Baraka, Male Aman, Female Aman, Male Slayer.
+* Done: Male Castanic, Elin.
+* Done but pending to add: Baraka, Male Aman, Female Aman, Male Slayer.
 
 ### Berserker
 
