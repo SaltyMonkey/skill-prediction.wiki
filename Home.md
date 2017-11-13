@@ -13,33 +13,27 @@
 
 ### Slayer
 
-* Done: Male Castanic, Elin.
-* Done but pending to add: Baraka, Male Aman, Female Aman, Male Slayer.
+* Done: Male Human, Male Aman, Female Aman, Male Castanic, Elin, Baraka.
 
 ### Berserker
 
-* Done: Elin.
-* Done but pending to add: Popori, Baraka, Male Castanic(Almost done).
+* Done: Popori, Elin, Male Castanic up to lvl 52, Baraka.
 
 ### Sorcerer
 
-* Done: All skills on all races up to lvl 18, so core pve dps stuff(Also Meteor Shower). Elin.
-
-* Fully Done but pending to add: Male Aman, Female Aman.
+* Done: All skills on all races up to lvl 18, so core pve dps stuff(Also Meteor Shower), Male Aman, Female Aman, Elin.
 
 ### Archer
 
-* Done: Elin.
-* Done but pending to add:  Male Human, Popori.
+* Done: Male Human, Popori, Elin.
 
 ### Priest
-
+s
 * Done: Male Casta, Elin
 
 ### Mystic
 
-* Done: Elin.
-* Done but pending to add: Male and Female High Elf.
+* Done: Male High elf, Female High Elf, Elin.
 
 ### Gunner
 
