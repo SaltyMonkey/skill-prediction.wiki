@@ -58,9 +58,6 @@ We found the skill and we know where to look so we just add **`/*`** at the star
 
 ![](https://i.imgur.com/SozhHO1.png)
 
-For advanced users: Don't bully my IDE
-
-
 Note: If when you open the file from config/skills.js it looks all spoopy and messy this is usually due to using Notepad!
 
 
