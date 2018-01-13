@@ -12,7 +12,7 @@ Repository by collaborator - have different implementation for nullChains;
 Have some another changes in lengths for some classes
 
 ### This repository:
-This repository - teamwork result by Leiki, Yunfei, SaltyMonkey and Undefined
+This repository - teamwork result by Leiki, Yunfei, SaltyMonkey, Kourinn and Undefined.
 
 This fork synced with last original version but different classes/races/genders got changes in lengths for skills/distances, added some QoL abilities in script and fixed some bugs from original repository.
 
