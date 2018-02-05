@@ -1,4 +1,4 @@
-# Commenting in JavaScript(aka if you want a skill to not be affected by SP)
+# Commenting in JavaScript(aka if you want a skill to not be affected by SP)**(Old)**
 
 
 *This doesn't work on the current version of Skill Prediction anymore, if you wish to disable a skill, edit the ``preset.js`` file.* This is staying for educational purposes i guess.
