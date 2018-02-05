@@ -10,7 +10,7 @@ I believe sidebears look pretty even if they can only pack so much data so i'll 
 
 ### Config
 
-Here's where can get most answers on what the config file is supposed to do in a basic way and will pretty much learn to edit it. Remember to at least havey a [a comfy text editor](https://notepad-plus-plus.org/download/v7.5.4.html]) for the job as usual.
+Here's where can get most answers on what the config file is supposed to do in a basic way and will pretty much learn to edit it. Remember to at least have [a comfy text editor](https://notepad-plus-plus.org/download/v7.5.4.html]) for the job as usual.
 
 ### Preset
 
@@ -19,3 +19,5 @@ This lone file contains pretty much all the bools for skills and classes, anythi
 Also, take a look at [Ping Compensation](https://github.com/Mister-Kay/ping-compensation) from [Kouriin](https://github.com/Mister-Kay) for a more in depth customization if you feel like!
 
 ### Ping
+
+Here will get explained how to use the two different methods of getting ping and ping spike control tools including ping history, in short, anything relevant to normal users.
