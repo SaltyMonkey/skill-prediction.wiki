@@ -1,6 +1,8 @@
 # Commenting in JavaScript(aka if you want a skill to not be affected by SP)
 
 
+*This doesn't work on the current version of Skill Prediction anymore, if you wish to disable a skill, use the ``preset.js`` file.* This is staying for educational purposes i guess.
+
 To comment something in JS we simply enclose the content with **`/*`** at the start and **`*/`** at the end, for classes you can add it to the whole thing instead of going skill per skill, also, **`//`** will do a single line comment, if you ever find that useful.
 
 
