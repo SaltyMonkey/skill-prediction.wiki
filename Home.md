@@ -5,3 +5,9 @@ This one Home page would be used as index for any content you may require from t
 I believe sidebears look pretty even if they can only pack so much data so i'll be using that for that while leaving broad enough descriptions of the contents on them on here as a, i suppose, an index should provide.
 
 ### Commands
+
+### Confing
+
+### Preset
+
+### Ping
