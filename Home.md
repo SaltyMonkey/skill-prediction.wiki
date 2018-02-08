@@ -21,3 +21,9 @@ Also, take a look at [Ping Compensation](https://github.com/Mister-Kay/ping-comp
 ### Ping
 
 Here will get explained how to use the two different methods of getting ping and ping spike control tools including ping history, in short, anything relevant to normal users.
+
+***
+
+### Guide on how to comment in JavaScript
+
+And old and not anymore relevant guide on how to comment in JS(And other languages!).
