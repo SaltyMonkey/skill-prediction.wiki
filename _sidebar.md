@@ -1,4 +1,8 @@
-**Docs List**
+**Troubleshooting**
+* 1
+* 2
+
+**User Usage**
 
 * [Commands](https://github.com/SaltyMonkey/skill-prediction/wiki/Commands)
 * [Config](https://github.com/SaltyMonkey/skill-prediction/wiki/Config)
