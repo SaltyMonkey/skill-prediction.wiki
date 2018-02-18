@@ -2,15 +2,15 @@
 
 This one Home page would be used as index for any content you may require from this wiki!
 
-I believe sidebears look pretty even if they can only pack so much data so i'll be using that for that purpose while leaving broad enough descriptions of the contents on them on here as a, i suppose, an index should provide.
+I believe sidebars look pretty even if they can only pack so much data so i'll be using that for that purpose while leaving broad enough descriptions of the contents on them on here as a, i suppose, an index should provide.
 
 ### Commands
 
- Here you will find any documentation you could for using the various SP commands and how to effectively use them.
+Here you will find any documentation you could for using the various SP commands and how to effectively use them.
 
 ### Config
 
-Here's where can get most answers on what the config file is supposed to do in a basic way and will pretty much learn to edit it. Remember to at least have [a comfy text editor](https://notepad-plus-plus.org/download/v7.5.4.html]) for the job as usual.
+Here's where can get most answers on what the config file is supposed to do in a basic way and pretty much learn to edit it. Remember to at least have [a comfy text editor](https://notepad-plus-plus.org/download/v7.5.4.html]) for the job as usual.
 
 ### Preset
 
