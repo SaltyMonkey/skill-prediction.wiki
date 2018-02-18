@@ -4,32 +4,33 @@ This one Home page would be used as index for any content you may require from t
 
 I believe sidebars look pretty even if they can only pack so much data so i'll be using that for that purpose while leaving broad enough descriptions of the contents on them on here as a, i suppose, an index should provide.
 
-### Troubleshooting
+### *Troubleshooting*
 * #### 1
 
 ***
 
-### User Usage
-* ### *Commands*
+### *User Usage*
+* ### Commands
 
 Here you will find any documentation you could for using the various SP commands and how to effectively use them.
 
-### Config
+* ### Config
 
 Here's where can get most answers on what the config file is supposed to do in a basic way and pretty much learn to edit it. Remember to at least have [a comfy text editor](https://notepad-plus-plus.org/download/v7.5.4.html]) for the job as usual.
 
-### Preset
+* ### Preset
 
 This lone file contains pretty much all the bools for skills and classes, anything you turn to false would be deactivated! Make sure to read the document and checking the comments inside the file if you do so edit!
 
 Also, take a look at [Ping Compensation](https://github.com/Mister-Kay/ping-compensation) from [Kouriin](https://github.com/Mister-Kay) for a more in depth customization if you feel like! (Or just because you may find it useful)
 
-### Ping
+* ### Ping
 
 Here will get explained how to use the two different methods of getting ping and ping spike control tools including ping history, in short, anything relevant to normal users.
 
 ***
 
-### Guide on how to comment in JavaScript
+### *Misc*
+* ### Guide on how to comment in JavaScript
 
 And old and not anymore relevant guide on how to comment in JS(And other languages!).
