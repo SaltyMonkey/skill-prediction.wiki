@@ -5,7 +5,7 @@ All races possess the same hitbox size excepting the **Aman** and **Baraka**. Am
 ### General
 
 #### `Lancer`
-* All races can successfully skate, this was equalized some patches ago. Distances aren't equal still but the differences range from 9 to 1 units which is quite fair.
+* All races can successfully skate, this was equalized some patches ago. Distances aren't equal still but the differences range from 9 to 1 units which is quite fair everything considered.
 
 #### `Berserker`
 * Thunder Strike reach is equalized among all races, the difference if any is minimal.
