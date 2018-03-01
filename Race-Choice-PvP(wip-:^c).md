@@ -30,7 +30,7 @@ All races possess the same hitbox size excepting the **Aman** and **Baraka**. Am
 #### `Cons`
 * Longest KD time animation.
 * Generally fairly low mobile with skills.
-  - Exceptions: Priest, Mystic
+  - Exceptions: Priest, Mystic, Sorc, Archer
 
 ### Male
 
