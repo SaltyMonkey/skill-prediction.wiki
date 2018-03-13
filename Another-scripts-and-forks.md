@@ -1,3 +1,11 @@
+# Another scripts
+
+Atm here only 2 diff scripts:
+1) Ping Remover 
+2) Scripts by Bernkastel
+
+**WARNING! Here diff script with name `PH` - it was builded from public and leaked scripts -> person trying to scam users. Be care.**
+
 # Forks
 Atm only **3** working repository at GitHub **(all another repositories can be malicious!)**
 1) Original by Pinkie Pie: https://github.com/pinkipi/skill-prediction
