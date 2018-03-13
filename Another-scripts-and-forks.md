@@ -1,6 +1,7 @@
 # Another scripts
 
-Atm here only 2 diff scripts:
+Atm here only 3 diff scripts:
+1) Skill Prediction
 1) Ping Remover 
 2) Scripts by Bernkastel
 
