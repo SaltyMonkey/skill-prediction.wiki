@@ -1,6 +1,5 @@
 **Troubleshooting**
-* 1
-* 2
+* [Bugreport guide](https://github.com/SaltyMonkey/skill-prediction/wiki/How-to-report-a-bug-correctly)
 
 **User Usage**
 * [Commands](https://github.com/SaltyMonkey/skill-prediction/wiki/Commands)
