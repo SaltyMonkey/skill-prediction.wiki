@@ -21,23 +21,23 @@ All races possess the same hitbox size with the exceptions of the **Aman** and *
 
 #### `Pros`
 * Passives
-  - Indomitable Spirit: Increases PvP defense by 10 when below 30% health(PVP).
-  - Resilience of Body: Recovers 50% of your Health after resurrecting over 10 seconds(PVP~E).
+  - Indomitable Spirit: Increases PvP defense by 10 when below 30% health**(PVP)**.
+  - Resilience of Body: Recovers 50% of your Health after resurrecting over 10 seconds**(PVP~E)**.
 ***
 * Actives
   - placepooper
 ### Male Aman
 
 #### `Pros`
-* Unique Stagger time animation, slightly longer which means the enemy should keep an specific timer and due to this may fail an staggerlock attempt(this also could be considered a con).
+* Unique Stagger time animation, slightly longer which means the enemy should keep an specific timer and due to this may fail an staggerlock attempt(this also could be considered a con)**(PVP)**.
 * Passives
-  - No Stranger to Pain: Decreases damage received by 10% when health is below 30%(PVP~E).
-  - Last Aman Standing: Halves the chances of getting knockdowned or immobilized for 30 seconds, 1 hour cd. Not really amusing but still worth noting(PVP~E).
-  - Increases Resistance to Purple debuffs by 10. This may save you from getting a purple debuff applied on you once a blue moon(PVP).
+  - No Stranger to Pain: Decreases damage received by 10% when health is below 30%**(PVP~E)**.
+  - Last Aman Standing: Halves the chances of getting knockdowned or immobilized for 30 seconds, 1 hour cd. Not really amusing but still worth noting**(PVP~E)**.
+  - Increases Resistance to Purple debuffs by 10. This may save you from getting a purple debuff applied on you once a blue moon**(PVP)**.
 
 #### `Cons`
-* Longest KD time animation.
-* Generally fairly low mobile with skills.
+* Longest KD time animation**(PVP)**.
+* Generally fairly low mobile with skills**(PVP, pve)**.
   - Exceptions: Priest, Mystic, Sorc, Archer
 
 ### Male
