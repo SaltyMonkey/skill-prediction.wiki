@@ -16,7 +16,7 @@ Here you will find any documentation in regards of using the various SP commands
 
 * ### [Config](https://github.com/SaltyMonkey/skill-prediction/wiki/Config)
 
-Here's where most of your questions will be answered on what the config file is supposed to do in a basic way and pretty much learn to edit it. Remember to at least have [a comfy text editor](https://notepad-plus-plus.org/download/]) for the job as usual.
+Here's where most of your questions will be answered on what the config file is supposed to do in a basic way and pretty much learn to edit it. Remember to at least have [a comfy text editor](https://notepad-plus-plus.org/download/#]) for the job as usual.
 
 * ### [Preset](https://github.com/SaltyMonkey/skill-prediction/wiki/Preset)
 
