@@ -4,7 +4,7 @@
 
 All races possess the same hitbox size excepting the **Aman** and **Baraka**. Amans hitbox is about 10% bigger in comparisson, not that bad, while barakas hitbox is about 33% bigger, somewhat considerable(this also means you're easier to heal, probably also more menacing!).
 
-#### Skill cancellations(Chains, block cancels, iframe cancels...etc)
+#### `Skill cancellations(Chains, block cancels, iframe cancels...etc)`
 
 * Cancellation times in skills are equalized among all races, this means that:
   - Any block cancelled skill has no difference in animation time(ergo there's no difference among zerks, lancers and dstance warriors if they're block cancelling).
