@@ -7,7 +7,7 @@ All races possess the same hitbox size excepting the **Aman** and **Baraka**. Am
 #### `Skill cancellations(Chains, block cancels, iframe cancels...etc)`
 
 * Cancellation times in skills are equalized among all races, this means that:
-  - Any block cancelled skill has no difference in animation time(ergo there's no difference among zerks, lancers and dstance warriors if they're block cancelling).
+  - Any block cancelled skill has no difference in animation time(ergo there's no racial difference among zerks, lancers and dstance warriors if they're block cancelling).
   - Any chain root skill as well has no difference in animation time.
   - Any hard cancelled skill as again expected has no difference in animation time.
 
