@@ -20,6 +20,10 @@ All races possess the same hitbox size with the exceptions of the **Aman** and *
 #### `Berserker`
 * Thunder Strike reach is equalized among all races, the difference if any is minimal.
 
+#### `Berserker(Intimidation)`
+
+[uwu](https://www.youtube.com/watch?v=IL7sovBjusk&feature=youtu.be)
+
 ### Male Human
 
 #### `Pros`
