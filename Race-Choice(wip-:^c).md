@@ -39,7 +39,7 @@ All races possess the same hitbox size with the exceptions of the **Aman** and *
 * Passives
   - No Stranger to Pain: Decreases damage received by 10% when health is below 30% **(PVP~E)**.
   - Last Aman Standing: Halves the chances of getting knockdowned or immobilized for 30 seconds, 1 hour cd. Not really amusing but still worth noting **(pvp~e)**.
-  - Increases Resistance to Purple debuffs by 10. This may save you from getting a purple debuff applied on you once a blue moon **(pvp)**.
+  - Increases Resistance to Purple debuffs by 10. This may save you from getting a purple debuff applied on you once in a blue moon **(pvp)**.
 
 #### `Cons`
 * Longest KD time animation **(PVP)**.
