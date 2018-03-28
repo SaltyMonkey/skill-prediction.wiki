@@ -1,6 +1,8 @@
 ##### **(pvp, pve)** = Almost negligible
 ##### **(PVP, PVE)** = Considerable
 
+Please do note that there will be a good amount of extrapolation on a practical sense on here, in reality the quality of the player is and will always be the main changing factor.
+
 ### General
 
 #### `Hitboxes`
