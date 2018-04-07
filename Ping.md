@@ -1,7 +1,7 @@
 ## Basic info
 
 Supported `ping` methods:
-* `active` - Pings the server with in game packets each X amount of seconds and calculates current ping based on response.
+* `active` - pings the server with in game packets each X amount of seconds and calculates current ping based on response.
 * `passive`- calculates ping based on skill casts and thus on each skill usage.
 
 Default: `active`.
