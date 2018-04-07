@@ -1,82 +1,33 @@
 ## Introduction
 
-You can disable/enable class/skill for class with `preset.js
+`preset.js` gives the option of disabling or enabling specific skills or classes from being emulated by SP. 
 
-Path: `<skill-prediction-folder>/config/preset.js`
+Path: `<skill-prediction-folder>/config/preset.js`.
 
-**WARNING! WARNING! WARNING!**
+*WARNING! WARNING! WARNING!*
 
-**Some classes using emulated abnormals for skills.**
+Some classes also utilize **abnormals emulation** for skills.
 
-**You can't disable these skills only with this preset.js**
+You can't disable these skills only with this `preset.js`.
 
-**You MUST comment values in abnormalities.js too**
+You **must** disable the triggered abnormals from the disabled skill in `abnormalities.js` too.
 
-**Path:** `Path: <skill-prediction-folder>/config/abnormalities.js`
+Path: `Path: <skill-prediction-folder>/config/abnormalities.js`.
 
-**WARNING! WARNING! WARNING!**
+*WARNING! WARNING! WARNING!*
 
-## How To
-Preset.js contains all clases in specific format + skills (specific format) but you can detect classes/skills by comments
+## How To Edit `Preset.js` 
 
-```// Warrior```
-
-or 
-
-```// Gunner```
-
-or skill section
-
-```2: true, // Evasive Roll```
-
-## Preset change
-
-### Basic info
-
-`"enabled"` - class activated
-
-`<Id>: true` - skill activated
-
-### Activation
-
-Example:
+This is best explained along an example of what you're gonna see inside the file. *You won't see the arrows written in the example from here on the actual file, that's part of the explanation.*
 
 ```JS
-0: { // Warrior
-		"enabled": true,
-		1: true, // Combo Attack
-		2: true, // Evasive Roll
-		3: true, // Torrent of Blows
-		4: true, // Rain of Blows
-		5: true, // Battle Cry
-		8: true, // Assault Stance
-		9: true, // Defensive Stance
+0: { // Warrior <- Class category.
+		"enabled": true, // <- Set this to false for disabling ALL skills for this class(this ignores skill specific settings, the ones from below).
+		1: true, // Combo Attack <- This skill is enabled.
+		2: true, // Evasive Roll <- This skill is enabled.
+		3: false, // Torrent of Blows <- This skill is disabled.
+		4: true, // Rain of Blows <- This skill is enabled.
+		5: true, // Battle Cry <- This skill is enabled.
+		8: false, // Assault Stance <- This skill is disabled.
+		9: false // Defensive Stance <- This skill is disabled.
 ```
-
-`0: { // Warrior` - class Warrior
-
-`"enabled":true,` - class activated
-
-`1: true, // Combo Attack` - combo attack emulation activated
-
-### Deactivation
-
-Example:
-
-```JS
-0: { // Warrior
-		"enabled": false,
-		1: false, // Combo Attack
-		2: false, // Evasive Roll
-		3: true, // Torrent of Blows
-		4: false, // Rain of Blows
-		5: false, // Battle Cry
-		8: true, // Assault Stance
-		9: true, // Defensive Stance
-```
-
-`0: { // Warrior` - class Warrior
-
-`"enabled":false,` - class deactivated (if class deactivated then all settings for skills will be ignored and emulation for class will be disable)
-
-`1: false, // Combo Attack` - combo attack emulation deactivated (class disabled - redundant deactivation)
