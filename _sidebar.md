@@ -8,4 +8,5 @@
 * [Ping](https://github.com/SaltyMonkey/skill-prediction/wiki/Ping)
 
 **Misc**
+* [Glossary](https://github.com/SaltyMonkey/skill-prediction/wiki/Glossary)
 * [How to comment in JS](https://github.com/SaltyMonkey/skill-prediction/wiki/A-guide-on-how-to-comment-in-JavaScript)
