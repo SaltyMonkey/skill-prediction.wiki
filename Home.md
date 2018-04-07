@@ -5,6 +5,8 @@ This one Home page would be used as index for any content you may require from t
 I believe sidebars look pretty even if they can only pack so much data so i'll be using that for that purpose while leaving broad enough descriptions of the contents on them on here as a, i suppose, an index should provide.
 
 ### *Troubleshooting*
+* ### [Frequent proxy related issues](https://github.com/SaltyMonkey/skill-prediction/wiki/Frequent-proxy-related-issues)
+
 * ### [Bugreport guide](https://github.com/SaltyMonkey/skill-prediction/wiki/How-to-report-a-bug-correctly)
 
 ***
@@ -31,6 +33,9 @@ Here will get explained how to use the two different methods of getting ping and
 ***
 
 ### *Misc*
+
+* ### [Glossary](https://github.com/SaltyMonkey/skill-prediction/wiki/Glossary)
+
 * ### [Guide on how to comment in JavaScript](https://github.com/SaltyMonkey/skill-prediction/wiki/A-guide-on-how-to-comment-in-JavaScript)
 
 And old and not anymore relevant guide on how to comment in JS(And other languages!).
