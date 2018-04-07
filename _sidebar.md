@@ -1,4 +1,5 @@
 **Troubleshooting**
+* [Concurrent proxy related issues](https://github.com/SaltyMonkey/skill-prediction/wiki/Concurrent-proxy-related-issues)
 * [Bugreport guide](https://github.com/SaltyMonkey/skill-prediction/wiki/How-to-report-a-bug-correctly)
 
 **User Usage**
