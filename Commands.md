@@ -1,6 +1,6 @@
 ## Introduction
 
-Current skill prediction support commands. User can use them from game chat.
+Current skill prediction support in game commands.
 
 ## Basic info
 
@@ -14,46 +14,44 @@ Example: `/8 sp config print`
 
 ## Commands
 
-### Basic commands
+### **Basic commands**
 
-*    `info` - basic info about current SP and configuration
+* `info` - print basic info about current SP and configuration.
  
-*    `strictdef` - switch for autoblock messages (affects only brawlers)
+* `strictdef` - switch for showing Brawler's Perfect Block messages if not rightfully showing(please do remember that this can cause crashes at very high ping).
     
-*    `mount` - switch for "your character mounted" check
+* `mount` - switch for blocking skills usage when mounting.
+     
+* `off` - disable SP. In addition to that, you should not be: mounting, in battle, dead or using a skill.  
     
-*    `off` - disable SP. You should be unmounted, not in battle and etc 
-    
-*    `on` - enable SP. You should be unmounted, not in battle and etc 
-    
-*    `load` - load current changes from the configuration file(basically for direct edits of the file and test).
+* `on` - enable SP. Same conditions from `sp off` likewise apply on this command. 
 
-### Extended commands
+### **Extended commands**
 
-Main command: `config`
+* Main command: `config`
 
-Sub commands:
+* Sub commands:
     
-*    `print` - print all current config 
+  - `print` - print current SP configuration.
  
-*    `generate` - try to generate config for your connection (TEST)
+  - `generate` - generate automatic configuration based ping.
     
-*    `reset` - discard current config in memory and load default settings
+  - `reset` - discard current configuration saved in memory and loads default settings.
     
-*    `reload` - just reload current config (useful for manual changes)
+  - `reload` - reload the configuration file(for direct edits of settings).
     
-*    `save` - save current configuration
+  - `save` - save current configuration.
 
-Main command: `ping`
+* Main command: `ping`
 
-*    `log` - print ping history
+  - `log` - print ping history.
 
-*    `<empty>` - basic ping info (you supposed to use just `/8 sp ping`)
+  - `<empty>` - print basic ping info (Ex: `/8 sp ping`).
 
-### Debug commands
+### **Debug commands**
 
-*    `debug` - switch for debug mode (output will be in console)
+* `debug` - switch for debug mode (output will be displayed in the console).
     
-*    `debugloc` - switch for location debug mode (output will be in console)
+* `debugloc` - switch for location debug mode (output will be displayed in the console).
     
-*    `debugabnorm` - switch for abnormals debug mode (output will be in console)
+* `debugabnorm` - switch for abnormals debug mode (output will be displayed in the console).
