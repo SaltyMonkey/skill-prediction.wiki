@@ -9,7 +9,7 @@ I believe sidebars look pretty even if they can only pack so much data so i'll b
 
 ***
 
-### *User Usage*
+### *Usage*
 * ### [Commands](https://github.com/SaltyMonkey/skill-prediction/wiki/Commands)
 
 Here you will find any documentation in regards of using the various SP commands and how to effectively use them.
