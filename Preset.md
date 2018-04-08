@@ -6,13 +6,13 @@ Path: `<skill-prediction-folder>/config/preset.js`.
 
 *WARNING! WARNING! WARNING!*
 
-Some classes also utilize **abnormals emulation** for skills.
+Some skills also utilize **abnormals emulation**.
 
 You can't disable these skills only with this `preset.js`.
 
 You **must** disable the triggered abnormals from the disabled skill in `abnormalities.js` too.
 
-Path: `Path: <skill-prediction-folder>/config/abnormalities.js`.
+Path: `<skill-prediction-folder>/config/abnormalities.js`.
 
 *WARNING! WARNING! WARNING!*
 
