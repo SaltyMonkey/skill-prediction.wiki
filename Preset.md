@@ -16,7 +16,7 @@ Path: `Path: <skill-prediction-folder>/config/abnormalities.js`.
 
 *WARNING! WARNING! WARNING!*
 
-## How To Edit `Preset.js` 
+## How To Edit Preset.js 
 
 This is best explained along an example of what you're gonna see inside the file. *You won't see the arrows written in the example from here on the actual file, that's part of the explanation.*
 
