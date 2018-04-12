@@ -2,7 +2,7 @@
 * [Frequent proxy related issues](https://github.com/SaltyMonkey/skill-prediction/wiki/Frequent-proxy-related-issues)
 * [Bugreport guide](https://github.com/SaltyMonkey/skill-prediction/wiki/How-to-report-a-bug-correctly)
 
-**User Usage**
+**Usage**
 * [Commands](https://github.com/SaltyMonkey/skill-prediction/wiki/Commands)
 * [Config](https://github.com/SaltyMonkey/skill-prediction/wiki/Config)
 * [Preset](https://github.com/SaltyMonkey/skill-prediction/wiki/Preset)
