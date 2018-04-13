@@ -24,7 +24,7 @@ Here's where most of your questions will be answered on what the config file is 
 
 This lone file contains pretty much all the bools for skills and classes, anything you turn to false would be deactivated! Make sure to read the document and checking the comments inside the file if you do so edit it!
 
-Also, take a look at [Ping Compensation](https://github.com/Mister-Kay/ping-compensation) from [Kouriin](https://github.com/Mister-Kay) for a more in depth customization if you feel like! (Or just because you may find it useful)
+Also, if you feel like it, take a look at [Ping Compensation](https://github.com/Mister-Kay/ping-compensation) by [Kourinn](https://github.com/Mister-Kay) for a more in depth customization. (Or just because you may find it useful)
 
 * ### [Ping](https://github.com/SaltyMonkey/skill-prediction/wiki/Ping)
 
