@@ -1,6 +1,6 @@
 ## Basic Details
 
-* Blazing Thrust is a skill composed as 3 different skill applications, these which can be:
+* Blazing Thrust is a skill composed with three different skill applications, these which can be:
 ```js
 * First Cast(Unchained)| Slow
 * First Cast(Chained)  | Fast
