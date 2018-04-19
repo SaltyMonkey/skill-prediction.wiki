@@ -20,7 +20,7 @@ This basically means that if you do a First Cast, wait 2 seconds and then do a S
 
 Now onto *why* this hidden buff is important. It will do the following:
 
-* Make **`[Overhanded Strike, Ultimate Overhanded Strike, Eviscerate, Measured Slice and Decimate/Punishing Blow]`** apply their own chaining versions and **cancelling any skill other than themselves**.
+* Make **`[Overhanded Strike, Ultimate Overhanded Strike, Eviscerate, Measured Slice and Decimate/Punishing Blow]`** apply their own chaining versions and **cancel any skill other than themselves**.
 * Expire after **1 second** once the Blazing thrust that casted it has ended(or even before because the 4 seconds natural duration has ended).
 
 Essentially, chains such as:
