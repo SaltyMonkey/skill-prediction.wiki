@@ -14,7 +14,7 @@
 
 ## If no skill can chain from Blazing Thrust how are there actual apparent chains then?
 
-Any cast of Blazing Thrust will apply a hidden buff for **4 seconds**(and with approx. a 30ms delay) but **only if the buff already doesn't exist.**
+Any cast of Blazing Thrust will apply a hidden buff for **4 seconds**(and delayed by approx. 30ms) but **only if the buff already doesn't exist.**
 
 This basically means that if you do a First Cast, wait a little and then do a Second Cast with the buff still active it won't be reapplied(this is important because it can mess what you may follow up with), had you waited a little more you'll have the buff again after the Second Cast. 
 
