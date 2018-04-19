@@ -38,7 +38,7 @@ Here will get explained how to use the two different methods of getting ping and
 
 Glossary of words regarding skill emulation.
 
-* ### [Understanding Slayer's Savage Strike Blazing Thrust chaining interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-Blazing-Thrust-chaining-interactions)
+* ### [Understanding Slayer's Savage Strike/Blazing Thrust chaining interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-Blazing-Thrust-chaining-interactions)
 
 Little Write-up about what's being presented.
 
