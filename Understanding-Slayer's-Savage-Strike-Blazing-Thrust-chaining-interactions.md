@@ -43,5 +43,6 @@ But what if i told you, that when you're in ICB and casting UOHS **you're not in
 
 ## Final notes
 
-* While the last chain presented is valid it has an odd behaviour where it may cancel itself but not in fact chain which can mess with timings and dps, i'm not aware of what causes it but adding a bit of delay somewhere between ***`BT -> UOHS -> UOHS`*** seems to avoid from that happening with the second UOHS(or maybe my ping sucks). A third UOHS is as well possible but it's very likely that one won't chain despite still having BT's hidden buff.
+* While the last chain presented is valid it has an odd behaviour where it may cancel itself but not in fact chain which can mess with timings and dps, i'm not aware of what causes it but adding a bit of delay somewhere between ***`BT -> UOHS -> UOHS`*** seems to avoid from that happening with the second UOHS(or maybe my ping sucks). 
+* A third UOHS is as well possible but it's very likely that one won't chain despite still having BT's hidden buff.
 * Blazing Thrust(And Unsheathe) can cancel skills at **any given time** which lets you for example, trigger glyphs from Eviscerate without putting the skill in Cooldown.
