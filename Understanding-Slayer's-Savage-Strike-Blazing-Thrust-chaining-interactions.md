@@ -16,7 +16,7 @@
 
 Any cast of Blazing Thrust will apply a hidden buff for **4 seconds**(and delayed by approx. 30ms) but **only if the buff already doesn't exist.**
 
-This basically means that if you do a First Cast, wait 2 seconds and then do a Second Cast with the buff still active it won't be reapplied(this is important because it can mess what you may follow up with), had you waited for the buff to run out and you'll have reapplied it on the Second Cast. 
+This basically means that if you do a First Cast, wait 2 seconds and then do a Second Cast with the buff still active, it won't be reapplied(this is important because it can mess what you may follow up with). Had you waited for the buff to run out and you'll have reapplied it on the Second Cast. 
 
 Now onto *why* this hidden buff is important. It will do the following:
 
