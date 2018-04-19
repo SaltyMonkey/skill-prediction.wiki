@@ -39,6 +39,8 @@ But what if i told you, that when you're in ICB and casting UOHS **you're not in
 
 ***`UOHS -> UOHS -> UOHS...`*** Simply is a valid chain when modified by the hidden buff because the server tries to match what the client queries with **(OHS)**, with the skill that it's being casted at the moment **(UOHS)** and sees it as a valid. From this point of view it's totally correct and it's the only pseudo exception to the rule.
 
+***
+
 ## Final notes
 
 * While the last chain presented is valid it has an odd behaviour where it may cancel itself but not in fact chain which can mess with timings and dps, i'm not aware of what causes it.
