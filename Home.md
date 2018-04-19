@@ -36,6 +36,12 @@ Here will get explained how to use the two different methods of getting ping and
 
 * ### [Glossary](https://github.com/SaltyMonkey/skill-prediction/wiki/Glossary)
 
+Glossary of words regarding skill emulation.
+
+* ### [Understanding Slayer's Savage Strike Blazing Thrust chaining interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-Blazing-Thrust-chaining-interactions)
+
+Little Write-up about what's being present.
+
 * ### [Guide on how to comment in JavaScript](https://github.com/SaltyMonkey/skill-prediction/wiki/A-guide-on-how-to-comment-in-JavaScript)
 
 And old and not anymore relevant guide on how to comment in JS(And other languages!).
