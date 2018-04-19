@@ -35,6 +35,11 @@ Or not chain at all because the buff expired so be mindful of the timer when usi
 
 Now here's some BHS retardation level. As before said, the hidden buff generated from Blazing Thrust in theory won't let OHS or UOHS chain from itself, this is not a valid chain.
 
-But what if i told you that when you're in ICB and casting UOHS **you're not in fact casting UOHS but OHS** which the server then turns into **UOHS**, yea.
+But what if i told you, that when you're in ICB and casting UOHS **you're not in fact casting UOHS but OHS** which the server then turns into **UOHS**, yea.
 
 ***`UOHS -> UOHS -> UOHS...`*** Simply is a valid chain when modified by the hidden buff because the server tries to match what the client queries with **(OHS)**, with the skill that it's being casted at the moment **(UOHS)** and sees it as a valid. From this point of view it's totally correct and it's the only pseudo exception to the rule.
+
+**Notes:**
+
+* While the last chain presented is valid it has an odd behaviour where it may cancel itself but not in fact chain which can mess with timings and dps, i'm not aware of what causes it.
+* Blazing Thrust(And Unsheathe) can cancel skills at **any given time** which lets you for example, trigger glyphs from Eviscerate without putting the skill in Cooldown.
