@@ -25,9 +25,7 @@ Now onto *why* this hidden buff is important. It will do the following:
 
 Essentially, chains such as:
 
-***`BT -> Pun. Blow -> MS`, `BT -> MS -> Evis.`, `BT -> Unsheathe -> Pun. Blow(with enough aspd)`*** and more are possible, or so for as long as the buff is still active. These and any from the modified skills are probably the most useful but remember, **these skills will chain from everything(except from themselves, k).**
-
-Or not chain at all because the buff expired so be mindful of the timer when using Blazing Thrust iterations since as explained above the buff won't be reapplied if it already exists.
+***`BT -> Pun. Blow -> MS`, `BT -> MS -> Evis.`, `BT -> Unsheathe -> Pun. Blow(with enough aspd)`*** and more are possible, or so for as long as the buff is still active. These and any from the modified skills are probably the most useful ones.
 
 ***
 
