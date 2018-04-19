@@ -40,7 +40,7 @@ Glossary of words regarding skill emulation.
 
 * ### [Understanding Slayer's Savage Strike Blazing Thrust chaining interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-Blazing-Thrust-chaining-interactions)
 
-Little Write-up about what's being present.
+Little Write-up about what's being presented.
 
 * ### [Guide on how to comment in JavaScript](https://github.com/SaltyMonkey/skill-prediction/wiki/A-guide-on-how-to-comment-in-JavaScript)
 
