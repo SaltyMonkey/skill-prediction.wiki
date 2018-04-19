@@ -23,7 +23,7 @@ Now onto *why* this hidden buff is important. It will do the following:
 * Make **`[Overhanded Strike, Ultimate Overhanded Strike, Eviscerate, Measured Slice and Decimate/Punishing Blow]`** apply their own chaining versions and **cancelling any skill other than themselves**.
 * Expire after **1 second** once the Blazing thrust that casted it has ended(or even before because the 4 seconds natural duration has ended).
 
-This essentially means that chains such as:
+Essentially, chains such as:
 
 ***`BT -> Pun. Blow -> MS`, `BT -> MS -> Evis.`, `BT -> Unsheathe -> Pun. Blow(with enough aspd)`*** and more are possible, or so for as long as the buff is still active. These and any from the modified skills are probably the most useful but remember, **these skills will chain from everything(except from themselves, k).**
 
