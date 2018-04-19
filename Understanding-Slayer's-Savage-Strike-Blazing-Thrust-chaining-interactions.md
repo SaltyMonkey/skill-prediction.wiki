@@ -31,6 +31,12 @@ Or not chain at all because the buff expired so be mindful of the timer when usi
 
 ***
 
+## Unsheathe charging speed
+
+Blazing Thrust first casts apply a hidden buff for **4 seconds**(and delayed by approx. 30ms) that increases Unsheathe charging speed by **40%**. The second cast, instead, removes the previous buff if present and applies another for the same duration that increases Unsheathe charging speed by **60%**.
+
+***
+
 ## UOHS -> UOHS
 
 Now here's some BHS retardation level. As before said, the hidden buff generated from Blazing Thrust in theory won't let OHS or UOHS chain from itself, this is not a valid chain.
@@ -44,5 +50,5 @@ But what if i told you, that when you're in ICB and casting UOHS **you're not in
 ## Final notes
 
 * The last presented chain has an odd behaviour where it may cancel itself but not in fact chain which can mess with timings and Dps, i'm not aware of what causes it but adding a tiny delay somewhere between ***`BT -> UOHS -> UOHS`*** seems to avoid from that happening with the second UOHS(or maybe my ping sucks). 
-* A third UOHS is as well possible but it's very likely that one will cast unchained despite still having BT's hidden buff.
+* A third UOHS is as well possible but it's very likely that one will cast unchained despite still having BT's hidden buff, perhaps it needs precise timing.
 * Blazing Thrust(And Unsheathe) can cancel skills at **any given time** which lets you for example, trigger glyphs from Eviscerate without putting the skill in Cooldown or as mechanism to 'raw' cast the first cast chained version.
