@@ -25,7 +25,7 @@ Now onto *why* this hidden buff is important. It will do the following:
 
 Essentially, chains such as:
 
-***`BT -> Pun. Blow -> MS`, `BT -> MS -> Evis.`, `BT -> Unsheathe -> Pun. Blow(with enough aspd)`*** and more are possible, or so for as long as the buff is still active. These and any from the modified skills are probably the most useful ones.
+***`BT -> Pun. Blow -> MS`, `BT -> MS -> Evis.`, `BT -> MS -> OHS`*** and more are possible, or so for as long as the buff is still active. These and any from the modified skills are probably the most useful ones.
 
 ***
 
@@ -47,4 +47,4 @@ But what if i told you, that when you're in ICB and casting UOHS **you're not in
 
 * The last presented chain has an odd behaviour where it may cancel itself but not in fact chain which can mess with timings and Dps, i'm not aware of what causes it but adding a tiny delay somewhere between ***`BT -> UOHS -> UOHS`*** seems to avoid from that happening with the second UOHS(or maybe my ping sucks). 
 * A third UOHS is as well possible but it's very likely that one will cast unchained despite still having BT's hidden buff, perhaps it needs precise timing.
-* Blazing Thrust(And Unsheathe) can cancel skills at **any given time** which lets you for example, trigger glyphs from Eviscerate without putting the skill in Cooldown or as mechanism to 'raw' cast the first cast chained version.
+* Blazing Thrust(And Unsheathe) can cancel skills at **any given time** which lets you for example, trigger glyphs from Eviscerate without putting the skill in Cooldown and/or as mechanism to 'raw' cast the first cast chained version.
