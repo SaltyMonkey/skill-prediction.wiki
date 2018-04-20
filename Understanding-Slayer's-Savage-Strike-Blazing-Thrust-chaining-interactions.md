@@ -8,11 +8,11 @@
 ```
 
 * Blazing Thrust Can Cancel and Chain from everything.
-* No skill other than itself can chain from it(I know, i'll explain).
+* **`[Overhanded Strike, Ultimate Overhanded Strike, Eviscerate, Measured Slice and Decimate/Punishing Blow]`** chain from it while also getting modified by it if the right conditions are met.
 
 ***
 
-## If no skill can chain from Blazing Thrust how are there actual apparent chains then?
+## Hidden properties
 
 Any cast of Blazing Thrust will apply a hidden buff for **4 seconds**(and delayed by approx. 30ms) but **only if the buff already doesn't exist.**
 
@@ -32,8 +32,6 @@ Essentially, chains such as:
 ## Unsheathe charging speed
 
 Blazing Thrust first casts apply a hidden buff for **4 seconds**(and delayed by approx. 30ms) that increases Unsheathe charging speed by **40%**. The second cast, instead, removes the previous buff if present and applies another for the same duration that increases Unsheathe charging speed by **60%**.
-
-***
 
 ## UOHS -> UOHS
 
