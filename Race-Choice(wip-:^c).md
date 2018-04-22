@@ -1,3 +1,5 @@
+-I should redo this with a greater format-
+
 ##### **(pvp, pve)** = Almost negligible
 ##### **(PVP, PVE)** = Considerable
 
