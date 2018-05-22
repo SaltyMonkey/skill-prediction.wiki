@@ -26,10 +26,6 @@ This lone file contains pretty much all the bools for skills and classes, anythi
 
 Also, if you feel like it, take a look at [Ping Compensation](https://github.com/Mister-Kay/ping-compensation) by [Kourinn](https://github.com/Mister-Kay) for a more in depth customization. (Or just because you may find it useful)
 
-* ### [Ping](https://github.com/SaltyMonkey/skill-prediction/wiki/Ping)
-
-Here will get explained how to use the two different methods of getting ping and ping spike control tools including ping history, in short, anything relevant to normal users.
-
 ***
 
 ### *Misc*
@@ -38,9 +34,9 @@ Here will get explained how to use the two different methods of getting ping and
 
 Glossary of words regarding skill emulation.
 
-* ### [Understanding Slayer's Savage Strike/Blazing Thrust chaining interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-Blazing-Thrust-chaining-interactions)
+* ### [Understanding Slayer's Savage Strike chain interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-chain-interactions)
 
-Little Write-up about what's being presented.
+Sumthing old and dum i wrote cuz i'm bored.
 
 * ### [Guide on how to comment in JavaScript](https://github.com/SaltyMonkey/skill-prediction/wiki/A-guide-on-how-to-comment-in-JavaScript)
 
