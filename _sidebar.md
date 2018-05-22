@@ -1,3 +1,7 @@
+**Home**
+
+[Home!](https://github.com/SaltyMonkey/skill-prediction/wiki)
+
 **Troubleshooting**
 * [Frequent proxy related issues](https://github.com/SaltyMonkey/skill-prediction/wiki/Frequent-proxy-related-issues)
 * [Bugreport guide](https://github.com/SaltyMonkey/skill-prediction/wiki/How-to-report-a-bug-correctly)
@@ -10,5 +14,5 @@
 
 **Misc**
 * [Glossary](https://github.com/SaltyMonkey/skill-prediction/wiki/Glossary)
-* [Understanding Slayer's Savage Strike/Blazing Thrust chaining interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-Blazing-Thrust-chaining-interactions)
+* Understanding Slayer's Savage Strike chain interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-chain-interactions)
 * [How to comment in JS](https://github.com/SaltyMonkey/skill-prediction/wiki/A-guide-on-how-to-comment-in-JavaScript)
