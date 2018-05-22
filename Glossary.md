@@ -13,7 +13,7 @@ Frames Per Second. todo kappa
 
 ### Desync 
 
-A state of desync exists when two or more parts posses different information about a particular something which then when utilized for interactions simply determines that these do not compare. Usually leading to issues if desire to be on sync.
+A state of desync exists when two or more parts posses different information about a particular something which then when utilized for interactions simply determines that these do not compare. Usually leading to issues if there's a need to be on sync.
 
 What this usually means in the context of Tera is that the **Client isn't synced with the Server and viceversa**. Commonly attributed to oddly teleporting in others player's screen this, being as well an undesired effect with its cause normally being attributed to **unstable networking, net code and emulation**, with the latter being heavily affected by the first two.
 
