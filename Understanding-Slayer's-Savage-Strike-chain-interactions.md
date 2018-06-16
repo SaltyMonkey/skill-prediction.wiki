@@ -14,7 +14,7 @@
 
 ## Hidden properties
 
-Any end animation of Savage Strike will apply a hidden buff for **1 second**(and delayed by approx. 30ms) but **only if the buff already doesn't exist.**
+Any end animation of Savage Strike will apply a hidden buff for **1 second** but **only if the buff already doesn't exist.**
 
 This buff will make **`[Overhanded Strike, Ultimate Overhanded Strike, Eviscerate, Measured Slice and Decimate/Punishing Blow]`** fast cast regardless of if they're chained or not and **cancel any skill other than themselves**.
 
