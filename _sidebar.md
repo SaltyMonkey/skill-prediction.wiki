@@ -13,4 +13,3 @@
 **Misc**
 * [Glossary](https://github.com/SaltyMonkey/skill-prediction/wiki/Glossary)
 * [Understanding Slayer's Savage Strike chain interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-chain-interactions)
-* [How to comment in JS](https://github.com/SaltyMonkey/skill-prediction/wiki/A-guide-on-how-to-comment-in-JavaScript)
