@@ -3,7 +3,7 @@
 * [Home!](https://github.com/SaltyMonkey/skill-prediction/wiki)
 
 **Troubleshooting**
-* [Frequent proxy related issues](https://github.com/SaltyMonkey/skill-prediction/wiki/Frequent-proxy-related-issues)
+* [FAQ](https://github.com/SaltyMonkey/skill-prediction/wiki/FAQ)
 * [Bugreport guide](https://github.com/SaltyMonkey/skill-prediction/wiki/How-to-report-a-bug-correctly)
 
 **Usage**
