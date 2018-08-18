@@ -5,8 +5,6 @@ This one Home page would be used as index for any content you may require from t
 I believe sidebars look pretty even if they can only pack so much data so i'll be using that for that purpose while leaving broad enough descriptions of the contents on them on here as a, i suppose, an index should provide.
 
 ### *Troubleshooting*
-* ### [FAQ](https://github.com/SaltyMonkey/skill-prediction/wiki/FAQ)
-
 * ### [Bugreport guide](https://github.com/SaltyMonkey/skill-prediction/wiki/How-to-report-a-bug-correctly)
 
 ***
