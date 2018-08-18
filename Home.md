@@ -37,7 +37,3 @@ Glossary of words regarding skill emulation.
 * ### [Understanding Slayer's Savage Strike chain interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-chain-interactions)
 
 Sumthing old and dum i wrote cuz i'm bored.
-
-* ### [Guide on how to comment in JavaScript](https://github.com/SaltyMonkey/skill-prediction/wiki/A-guide-on-how-to-comment-in-JavaScript)
-
-And old and not anymore relevant guide on how to comment in JS(And other languages!).
