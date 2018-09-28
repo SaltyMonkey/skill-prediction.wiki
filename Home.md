@@ -32,6 +32,6 @@ Also, if you feel like it, take a look at [Ping Compensation](https://github.com
 
 Glossary of words regarding skill emulation.
 
-* ### [Understanding Slayer's Savage Strike chain interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-chain-interactions)
+* ### [Understanding Slayer's Savage Strike, Unsheathe & Related Skills](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike,-Unsheathe-&-Related-Skills)
 
 Sumthing old and dum i wrote cuz i'm bored.
