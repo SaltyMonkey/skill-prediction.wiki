@@ -12,4 +12,4 @@
 
 **Misc**
 * [Glossary](https://github.com/SaltyMonkey/skill-prediction/wiki/Glossary)
-* [Understanding Slayer's Savage Strike chain interactions](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike-chain-interactions)
+* [Understanding Slayer's Savage Strike, Unsheathe & Related Skills](https://github.com/SaltyMonkey/skill-prediction/wiki/Understanding-Slayer's-Savage-Strike,-Unsheathe-&-Related-Skills)
