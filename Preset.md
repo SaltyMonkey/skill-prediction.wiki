@@ -10,7 +10,7 @@ This is best explained along an example of what you're gonna see inside the file
 
 ```JS
 0: { // Warrior <- Class category.
-		"enabled": true, // <- Set this to false for disabling ALL skills for this class(this ignores skill specific settings, the ones from below).
+		"enabled": true, // <- Set this to false for disabling ALL skills for this class.
 		1: true, // Combo Attack <- This skill is enabled.
 		2: true, // Evasive Roll <- This skill is enabled.
 		3: false, // Torrent of Blows <- This skill is disabled.
