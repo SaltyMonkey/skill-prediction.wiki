@@ -4,7 +4,7 @@
 
 Path: `<skill-prediction-folder>/config/preset.awoke2.js`.
 
-## How To Edit Preset.js
+## How To Edit the Preset file
 
 This is best explained along an example of what you're gonna see inside the file. Everything after <- is my own comment from here. So without furhter do, you'll notice it's quite simple as expected.
 
